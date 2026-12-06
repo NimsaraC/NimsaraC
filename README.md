@@ -35,7 +35,7 @@
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nimsarac&theme=tokyonight&hide_border=true&background=0D1117" height="165" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=NimsaraC&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs?username=NimsaraC&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Top Languages" />
 </div>
 
 ---
